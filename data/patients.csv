@@ -1,0 +1,11 @@
+PatientID,Age,Gender,Disease,Cost,StayDuration
+1,45,Female,Diabetes,35000,4
+2,60,Male,Heart Disease,95000,8
+3,32,Female,Fever,8000,2
+4,50,Male,Asthma,15000,3
+5,70,Female,Heart Disease,120000,10
+6,28,Male,Fever,6000,1
+7,40,Female,Diabetes,30000,5
+8,65,Male,Stroke,85000,7
+9,55,Female,Asthma,18000,4
+10,30,Male,Fever,7000,2
